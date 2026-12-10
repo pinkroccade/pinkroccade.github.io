@@ -1,0 +1,123 @@
+/**
+ * PRLG huisstijl -> component-stijl.
+ * Regels volgen brand-source/PinkRoccade_Copilot_huisstijl_instructies.md §8.6:
+ * donkerblauw voor tabelkoppen/lijnen, lichtgrijs voor rustige vlakken,
+ * pink alleen als accent (niet voor grote tekstvlakken).
+ */
+
+/* Tussenkoppen: donkerblauwe onderstreping i.p.v. de standaard grijze divider */
+.vp-doc h2 {
+  border-top: none;
+  border-bottom: 1px solid var(--prlg-dark-blue);
+}
+
+/* Tabellen: donkerblauwe kop, lichtgrijze zebra-rijen, ruim en scanbaar */
+.vp-doc table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.vp-doc table th {
+  background-color: var(--prlg-dark-blue);
+  color: #ffffff;
+  border: 1px solid var(--prlg-dark-blue);
+}
+
+.vp-doc table td {
+  border: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc table tr:nth-child(even) td {
+  background-color: var(--prlg-light-grey);
+}
+
+.dark .vp-doc table tr:nth-child(even) td {
+  background-color: var(--vp-c-bg-soft);
+}
+
+/* Hero-sectie met de blue-pink gradiënt, voor gebruik op landingspagina's */
+.prlg-hero-gradient {
+  background: var(--prlg-gradient);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.prlg-hero-gradient h1,
+.prlg-hero-gradient p {
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Vloeiende lijnvorm-motief (subtiele decoratie achter content, zie brandbook §"Use of element") */
+.prlg-flow-shape {
+  position: absolute;
+  inset: -20% -10%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.25), transparent 55%),
+    radial-gradient(circle at 75% 70%, rgba(255, 255, 255, 0.18), transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Herbruikbare knoppen voor gebruik in gewone markdown-content (buiten de hero, waar VPButton al werkt) */
+.prlg-btn {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid transparent;
+}
+
+.prlg-btn--brand {
+  background-color: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text) !important;
+}
+
+.prlg-btn--brand:hover {
+  background-color: var(--vp-button-brand-hover-bg);
+}
+
+.prlg-btn--alt {
+  background-color: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1) !important;
+  border-color: var(--vp-c-divider);
+}
+
+.prlg-btn--alt:hover {
+  border-color: var(--prlg-dark-blue);
+}
+
+/* Kleurstalen-component voor de showcase-pagina */
+.prlg-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.prlg-swatch {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.prlg-swatch-color {
+  height: 72px;
+}
+
+.prlg-swatch-label {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  background: var(--vp-c-bg-soft);
+}
+
+.prlg-swatch-label code {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+}

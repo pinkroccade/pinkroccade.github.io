@@ -1,0 +1,61 @@
+# Eén bron voor alle tegels. Een label staat er alleen als de repo het zelf documenteert.
+# badges: k = naam, v = waarde zoals de repo het zelf documenteert; state: pending = nog niet (volledig) getoetst
+groups:
+  - id: software
+    title: Community software
+    intro: Software die gemeenten zelf kunnen gebruiken en doorontwikkelen.
+  - id: api
+    title: API-specificaties
+    intro: Open contracten voor gegevensuitwisseling, volgens Nederlandse standaarden.
+  - id: lab
+    title: Lab
+    intro: Voorstellen en experimenten, nog in ontwikkeling.
+
+projects:
+  - repo: nl-portal
+    group: software
+    title: NL Portal
+    summary: Inwonerportaal voor meerdere gemeenten, gebouwd op Common Ground en MijnServices.
+    badges:
+      - {k: "Licentie", v: "EUPL 1.2"}
+      - {k: "ASVS", v: "5.0"}
+      - {k: "WCAG", v: "2.2 AA"}
+      - {k: "NL Design System", v: "ja"}
+    docs: true
+  - repo: mijnagenda-api
+    group: api
+    title: MijnAgenda API
+    summary: Agenda-afspraken opvragen voor NL Portal en andere MijnOmgevingen.
+    badge: Spec
+    badges:
+      - {k: "Licentie", v: "EUPL 1.2"}
+      - {k: "OAS", v: "3.0.3"}
+      - {k: "NL API Design Rules", v: "CI-check"}
+      - {k: "NL GOV OAuth", v: "1.1.0"}
+    docs: true
+  - repo: geboorteaangifte-api
+    group: api
+    title: Geboorteaangifte API
+    summary: De verklaring van arts of verloskundige delen met de gemeente voor digitale geboorteaangifte.
+    badge: Spec
+    badges:
+      - {k: "Licentie", v: "EUPL 1.2"}
+      - {k: "OAS", v: "3.0.3"}
+      - {k: "NL API Design Rules", v: "CI-check"}
+    docs: true
+  - repo: diftar-api
+    group: api
+    title: Diftar Ledigingen API
+    summary: Common Ground API voor afvalledigingen bij gedifferentieerde tarieven.
+    badge: Spec
+    badges:
+      - {k: "OAS", v: "3.0.3"}
+      - {k: "NL API Design Rules", v: "CI-check"}
+      - {k: "NL GOV OAuth", v: "1.1.0"}
+    docs: true
+  - repo: mijnservices-dev-guide
+    group: lab
+    title: MijnServices Dev Guide
+    summary: Concept voor een gedeelde bron van kaders en standaarden bij nieuwe MijnServices-projecten.
+    badge: Concept
+    docs: false

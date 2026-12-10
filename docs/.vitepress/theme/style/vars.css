@@ -1,0 +1,65 @@
+/**
+ * PRLG huisstijl -> VitePress design tokens.
+ * Bronwaarden: ../../../brand-source/tokens.json
+ *
+ * Aanname: de huisstijl-bron definieert geen expliciete dark-mode-palet.
+ * De dark-mode-waarden hieronder zijn een redelijke afleiding (zelfde
+ * kleuren, aangepaste achtergrond/zachte tinten voor contrast) en geen
+ * officieel voorgeschreven kleurenschema.
+ */
+
+:root {
+  /* PRLG basiskleuren, direct beschikbaar voor eigen componenten/pagina's */
+  --prlg-pink: #e2007a;
+  --prlg-pink-dark: #a3005a;
+  --prlg-dark-blue: #004a91;
+  --prlg-grey: #a4a6a7;
+  --prlg-light-pink: #ec6dd4;
+  --prlg-light-blue: #53b7ed;
+  --prlg-light-grey: #eeeeee;
+  --prlg-gradient: linear-gradient(120deg, #53b7ed 0%, #a092e1 50%, #ec6dd4 100%);
+
+  /* Merkkleur = pink, functioneel voor links/accenten (niet grote tekstvlakken) */
+  --vp-c-brand-1: var(--prlg-pink);
+  --vp-c-brand-2: var(--prlg-pink-dark);
+  --vp-c-brand-3: var(--prlg-light-pink);
+  --vp-c-brand-soft: rgba(226, 0, 122, 0.14);
+
+  --vp-button-brand-bg: var(--prlg-pink);
+  --vp-button-brand-hover-bg: var(--prlg-pink-dark);
+  --vp-button-brand-active-bg: var(--prlg-pink-dark);
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-border: transparent;
+
+  /* Homepage hero: naam in de blue-pink gradiënt */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: var(--prlg-gradient);
+
+  /* Rustige vlakken/achtergronden in lichtgrijs, donkerblauw voor nadruk */
+  --vp-c-bg-soft: var(--prlg-light-grey);
+  --vp-custom-block-tip-border: var(--prlg-dark-blue);
+  --vp-custom-block-tip-text: var(--vp-c-text-1);
+  --vp-custom-block-tip-bg: var(--prlg-light-grey);
+}
+
+.dark {
+  --vp-c-brand-1: var(--prlg-light-pink);
+  --vp-c-brand-2: var(--prlg-pink);
+  --vp-c-brand-3: var(--prlg-light-pink);
+  --vp-c-brand-soft: rgba(236, 109, 212, 0.16);
+
+  --vp-button-brand-bg: var(--prlg-pink);
+  --vp-button-brand-hover-bg: var(--prlg-light-pink);
+  --vp-button-brand-active-bg: var(--prlg-light-pink);
+
+  /* --vp-c-bg-soft wordt in :root naar lichtgrijs gezet t.b.v. lichte modus;
+     hier expliciet terugzetten naar VitePress' eigen donkere tint, anders
+     blijven zebra-rijen/call-outs lichtgrijs (onleesbaar) in donkere modus. */
+  --vp-c-bg-soft: #202127;
+
+  --vp-custom-block-tip-border: var(--prlg-light-blue);
+  --vp-custom-block-tip-bg: rgba(83, 183, 237, 0.12);
+  --vp-custom-block-tip-text: var(--vp-c-text-1);
+}

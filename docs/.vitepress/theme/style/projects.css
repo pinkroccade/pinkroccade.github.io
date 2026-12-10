@@ -1,0 +1,71 @@
+.prlg-projects { max-width: 1152px; margin: 0 auto; padding: 0 24px 64px; }
+.prlg-group { margin-top: 48px; }
+.prlg-group h2 { margin: 0; border: 0; padding: 0; color: var(--prlg-dark-blue); font-size: 28px; }
+.dark .prlg-group h2 { color: var(--prlg-light-blue); }
+.prlg-group-intro { margin: 4px 0 20px; color: var(--vp-c-text-2); }
+.prlg-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.prlg-tile { display: flex; flex-direction: column; gap: 12px; padding: 20px; background: var(--vp-c-bg-soft);
+  border: 1px solid transparent; border-radius: 12px; transition: border-color .2s, transform .2s; }
+.prlg-tile:hover, .prlg-tile:focus-within { border-color: var(--prlg-pink); transform: translateY(-2px); }
+.prlg-tile-main { display: block; color: inherit; text-decoration: none; flex: 1; position: relative; }
+.prlg-tile-main::after { content: ''; position: absolute; inset: -20px -20px -60px; } /* hele tegel klikbaar */
+.prlg-tile-main h3 { margin: 0 0 6px; font-size: 20px; color: var(--prlg-pink); }
+.dark .prlg-tile-main h3 { color: var(--prlg-light-pink); }
+.prlg-tile-main p { margin: 0; color: var(--vp-c-text-2); line-height: 1.5; }
+.prlg-badge { float: right; font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 999px;
+  background: var(--prlg-dark-blue); color: #fff; }
+  color: var(--prlg-dark-blue); background: transparent; margin: 0; }
+.prlg-links { display: flex; gap: 16px; font-size: 14px; font-weight: 500; position: relative; z-index: 1; }
+.prlg-links a { color: var(--vp-c-brand-1); }
+.prlg-projects a { text-decoration: none; }
+.prlg-links a:hover { text-decoration: underline; }
+.prlg-projects li { margin: 0; }
+.prlg-projects li::marker { content: none; }
+.prlg-projects a::after { content: none !important; }
+
+/* Compactere hero zodat de tegels boven de vouw beginnen */
+.VPHome .VPHero { padding-top: calc(var(--vp-nav-height) + 24px); padding-bottom: 0; }
+.VPHero .name { font-size: 40px; line-height: 1.1; }
+.VPHero .text { font-size: 28px; line-height: 1.2; }
+.VPHero .tagline { font-size: 18px; padding-top: 12px; }
+.VPHero .actions { padding-top: 16px; }
+.prlg-group:first-child { margin-top: 24px; }
+
+/* Roze sfeer: zachte tint van lightPink over de hele pagina, tegels wit */
+.VPHome { background: linear-gradient(180deg, #fbe3f3 0%, #fdf1f9 45%, #fff 100%); }
+.dark .VPHome { background: linear-gradient(180deg, #3a1630 0%, #1b1b1f 60%); }
+.prlg-tile { background: #fff; box-shadow: 0 1px 3px rgba(226, 0, 122, .10); }
+.dark .prlg-tile { background: #26262b; }
+.VPHome .VPHero { padding-bottom: 8px; }
+
+/* Badges in de stijl van shields.io (zoals in de README's) */
+.prlg-badges { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.prlg-b { display: inline-flex; font-size: 11px; line-height: 20px; font-weight: 500; border-radius: 3px; overflow: hidden; }
+.prlg-b-k { padding: 0 6px; background: #555; color: #fff; }
+.prlg-b-v { padding: 0 6px; background: var(--prlg-dark-blue); color: #fff; }
+.prlg-b-pending .prlg-b-v { background: var(--prlg-grey); }
+.prlg-links a { display: inline-flex; align-items: center; gap: 6px; }
+.prlg-links svg { width: 16px; height: 16px; }
+.prlg-projects .prlg-badges { margin: 0 !important; padding: 0 !important; }
+.prlg-projects .prlg-links { gap: 20px; }
+
+/* Pink Common Ground-logo in de navbar */
+.VPNavBarTitle .VPImage.logo { height: 44px; width: auto; }
+
+/* Badges: allemaal exact even hoog */
+.prlg-projects .prlg-b { height: 20px; align-items: stretch; line-height: 20px; box-sizing: border-box; }
+.prlg-projects .prlg-b-k, .prlg-projects .prlg-b-v { display: block; height: 20px; line-height: 20px; }
+.prlg-projects .prlg-badges { align-items: center; }
+
+/* Repository / Documentatie als nette knoppen onderin de tegel */
+.prlg-projects .prlg-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: auto; }
+.prlg-projects .prlg-links a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 12px;
+  border: 1px solid var(--prlg-pink); border-radius: 8px; color: var(--prlg-pink); font-size: 14px; font-weight: 500;
+  text-decoration: none; transition: background .15s, color .15s; }
+.prlg-projects .prlg-links a:hover { background: var(--prlg-pink); color: #fff; text-decoration: none; }
+.dark .prlg-projects .prlg-links a { color: var(--prlg-light-pink); border-color: var(--prlg-light-pink); }
+.dark .prlg-projects .prlg-links a:hover { background: var(--prlg-light-pink); color: #1b1b1f; }
+
+/* Fix uitlijning: VitePress geeft li + li 8px marge-top */
+.prlg-projects .prlg-badges li, .prlg-projects .prlg-badges li + li { margin: 0 !important; }
+.prlg-projects .prlg-links { margin-top: 1rem; }

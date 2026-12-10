@@ -14,7 +14,7 @@ groups:
 projects:
   - repo: nl-portal
     group: software
-    title: NL Portal
+    title: NL Portal Pink Edition
     summary: Inwonerportaal voor meerdere gemeenten, gebouwd op Common Ground en MijnServices.
     badges:
       - {k: "Licentie", v: "EUPL 1.2"}

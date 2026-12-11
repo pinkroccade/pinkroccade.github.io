@@ -59,3 +59,14 @@ projects:
     summary: Concept voor een gedeelde bron van kaders en standaarden bij nieuwe MijnServices-projecten.
     badge: Concept
     docs: false
+  - repo: mijngemeenteprofiel-api
+    group: lab
+    title: Mijn Gemeenteprofiel API
+    summary: Inwoners beheren hun contactgegevens en contactvoorkeuren bij de gemeente, zodat bekend is hoe en of zij bereikt mogen worden.
+    badge: Concept
+    badges:
+      - {k: "Licentie", v: "EUPL 1.2"}
+      - {k: "OAS", v: "3.0.3"}
+      - {k: "NL API Design Rules", v: "CI-check"}
+      - {k: "NL GOV OAuth", v: "1.1.0"}
+    docs: true
